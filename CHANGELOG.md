@@ -3,6 +3,19 @@
 All notable changes to NetDashboard will be documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [1.0.13] - 2026-12-06
+
+### Changed
+
+Dependency and CI updates merged since v1.0.12, each with green checks:
+
+- chore(ci): Bump the actions group across 1 directory with 6 updates (#56)
+- ci(dependabot): monatlich und gruppiert (#59)
+- chore(ci): Bump the actions group with 5 updates (#60)
+- chore(deps): Bump the nuget group with 3 updates (#61)
+
+---
+
 ## [1.0.12] - 2026-10-12
 
 ### Changed
